@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+}
+.student-list-container {
+  max-width: 75%;
+  height: 90vh;
+  margin: 40px auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  overflow-x: auto; 
+}
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+.search-input,
+select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  margin-top: 10px;
+}
+
+.search-input {
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+select {
+  min-width: 160px;
+}
+
+.filter-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f9f9f9;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+  border: 1px solid #ccc;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+th {
+  background-color: #4f46e5;
+  color: white;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+input[type="text"] {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  color: white;
+}
+
+
+.button1,
+.button2 {
+  background-color: #256fd1;
+}
+
+.button3,
+.button4 {
+  background-color: red;
+}
+
+.button1 { background-color: #256fd1; padding: 7px 19px;} 
+.button2 { background-color: #256fd1;padding: 7px 19px; } 
+.button3 { background-color: red;padding: 6px 12px; }     
+.button4 { background-color: red;padding: 6px 12px; }     
+
+
+button:hover {
+  opacity: 0.9;
+}
+
+.pagination-buttons {
+  display: flex;
+  float: right;
+  align-items: center;
+  gap: 8px;
+  margin-top: 5px;
+  width: 30%;
+}
+
+.pagination-buttons button {
+  background-color: #4f46e5;
+  color: white;
+  padding: 11px 15px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pagination-buttons button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination-buttons button:hover:not(:disabled) {
+  background-color: #3730a3;
+}
+
+.page-info {
+  font-size: 16px;
+  color: #333;
+  padding: 25px;
+  white-space: nowrap;
+}
+p {
+  font-size: 16px;
+  color: #555;
+}
+@media (max-width: 768px) {
+  .search-input,
+  select {
+    width: 90%;
+  }
+
+  .pagination-buttons {
+    width: 100%;
+    justify-content: center;
+    float: none;
+    margin-top: 10px;
+  }
+
+  .page-info {
+    padding: 10px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+  }
+
+  .filter-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

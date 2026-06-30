@@ -1,0 +1,99 @@
+
+.email-card {
+  background-color: #ffffffee; 
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+.email-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 24px;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+input {
+  padding: 10px;
+  margin-top: 5px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.send-btn,
+.close-btn {
+  flex: 1;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.send-btn {
+  background-color: #6c63ff;
+  color: white;
+  margin-right: 10px;
+}
+
+.send-btn:hover {
+  background-color: #574dff;
+}
+
+.close-btn {
+  background-color: #ccc;
+  color: #000;
+}
+
+.close-btn:hover {
+  background-color: #b3b3b3;
+}
+
+@media (max-width: 600px) {
+  .email-card {
+    width: 90%;
+    padding: 25px 20px;
+    border-radius: 12px;
+  }
+
+  .email-card h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  input {
+    font-size: 13px;
+    padding: 9px;
+  }
+
+  .button-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .send-btn,
+  .close-btn {
+    width: 100%;
+    margin-right: 0;
+    font-size: 13px;
+    padding: 10px;
+  }
+}
